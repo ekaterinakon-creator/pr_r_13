@@ -1,0 +1,14 @@
+D:\simss\projectssss\Pr.r.13\bin\Debug\Pr.r.13.exe.config
+D:\simss\projectssss\Pr.r.13\bin\Debug\Pr.r.13.exe
+D:\simss\projectssss\Pr.r.13\bin\Debug\Pr.r.13.pdb
+D:\simss\projectssss\Pr.r.13\obj\Debug\Pr.r.13.csproj.AssemblyReference.cache
+D:\simss\projectssss\Pr.r.13\obj\Debug\Pr.r.13.csproj.CoreCompileInputs.cache
+D:\simss\projectssss\Pr.r.13\obj\Debug\Pr.r.13.exe
+D:\simss\projectssss\Pr.r.13\obj\Debug\Pr.r.13.pdb
+D:\Users\1213-11\Documents\2-ИСП\Кондратюк Е. С\pr_r_13-main\pr_r_13-main\Pr.r.13\bin\Debug\Pr.r.13.exe.config
+D:\Users\1213-11\Documents\2-ИСП\Кондратюк Е. С\pr_r_13-main\pr_r_13-main\Pr.r.13\bin\Debug\Pr.r.13.exe
+D:\Users\1213-11\Documents\2-ИСП\Кондратюк Е. С\pr_r_13-main\pr_r_13-main\Pr.r.13\bin\Debug\Pr.r.13.pdb
+D:\Users\1213-11\Documents\2-ИСП\Кондратюк Е. С\pr_r_13-main\pr_r_13-main\Pr.r.13\obj\Debug\Pr.r.13.csproj.AssemblyReference.cache
+D:\Users\1213-11\Documents\2-ИСП\Кондратюк Е. С\pr_r_13-main\pr_r_13-main\Pr.r.13\obj\Debug\Pr.r.13.csproj.CoreCompileInputs.cache
+D:\Users\1213-11\Documents\2-ИСП\Кондратюк Е. С\pr_r_13-main\pr_r_13-main\Pr.r.13\obj\Debug\Pr.r.13.exe
+D:\Users\1213-11\Documents\2-ИСП\Кондратюк Е. С\pr_r_13-main\pr_r_13-main\Pr.r.13\obj\Debug\Pr.r.13.pdb
